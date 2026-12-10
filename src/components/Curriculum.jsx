@@ -124,7 +124,7 @@ const Curriculum = () => {
           Mi formación, experiencia y stack técnico.
         </p>
         <a
-          href="../Curriculum Arturo-qr.pdf"
+          href="../Adel_Aguilar_CV_Ingeniero_IA_ES.pdf"
           download="Curriculum_Arturo.pdf"
           className={styles.downloadBtn}
         >
